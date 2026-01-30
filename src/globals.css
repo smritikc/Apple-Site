@@ -1,0 +1,40 @@
+@import "tailwindcss";
+@import "./tokens.css";
+
+/* Reset styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body styles */
+body {
+  color: white;
+  width: 100dvw;
+  overflow-x: hidden;
+  height: 100%;
+  background: #000;
+  border-color: #3b3b3b;
+  
+  /* Accessibility: Remove user-select: none from body */
+  /* Let users select text where appropriate */
+}
+
+/* Canvas styles */
+canvas {
+  touch-action: none;
+ /* Add here instead of body */
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+   user-select: none; 
+}
+
+/* Layout utilities */
+.scrim-max-width {
+  margin-inline-start: auto;
+  margin-inline-end: auto;
+  position: relative;
+  max-width: var(--scrim-max-width);
+}
